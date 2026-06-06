@@ -39,7 +39,7 @@
       max-width: calc(100% / 2 - 24px / 2);
     }
 
-    @include mobile {
+    @include tablet {
       flex: 1 1 100%;
       max-width: 100%;
     }

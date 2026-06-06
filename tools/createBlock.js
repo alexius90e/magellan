@@ -51,7 +51,7 @@ function createBlock(blockName) {
           </div>
         </section>
       </body>
-      </html>`;
+    </html>`;
     fs.writeFileSync(htmlPath, htmlContent, 'utf-8');
     console.log(`Создан файл: ${htmlPath}`);
   } else {
@@ -60,23 +60,20 @@ function createBlock(blockName) {
 
   // создаём scss
   if (!fs.existsSync(scssPath)) {
-    const scssContent = `@import './variables';
-@import './mixins';
+    const scssContent = `
+      @import './mixins';
 
-.${blockName} {
-  &__title {
-  }
+      .${blockName} {
+        &__ {
+        }
 
-  &__description {
-  }
-}`;
+    }`;
     fs.writeFileSync(scssPath, scssContent, 'utf-8');
     console.log(`Создан файл: ${scssPath}`);
   } else {
     console.log(`Файл ${scssPath} уже существует`);
   }
 
-  // создаём папку assets
   if (!fs.existsSync(assetFolder)) {
     fs.mkdirSync(assetFolder, { recursive: true });
     console.log(`Создана папка: ${assetFolder}`);
@@ -85,5 +82,4 @@ function createBlock(blockName) {
   }
 }
 
-// обработка всех блоков
 blockNames.forEach(createBlock);

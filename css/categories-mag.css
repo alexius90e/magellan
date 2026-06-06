@@ -55,7 +55,7 @@
     max-width: calc(50% - 12px);
   }
 }
-@media (max-width: 576px) {
+@media (max-width: 768px) {
   .categories-mag__item {
     -webkit-box-flex: 1;
         -ms-flex: 1 1 100%;

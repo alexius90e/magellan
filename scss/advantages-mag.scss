@@ -1,0 +1,61 @@
+@import './mixins';
+
+.advantages-mag {
+  background: #1f2023;
+
+  &__container {
+    padding: 0 15px;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 24px;
+    box-sizing: border-box;
+    border: 1px solid #3a3a3a;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #1e212a 0%, #1b3d91 100%);
+
+    @include desktop {
+      flex-wrap: wrap;
+    }
+  }
+
+  &__item {
+    flex: 0 0 calc(100% / 4 - 40px / 4 * 3);
+    max-width: 278px;
+
+    @include desktop {
+      flex: 0 0 calc(100% / 2 - 40px / 2);
+      max-width: calc(100% / 2 - 24px / 2);
+    }
+
+    @include tablet {
+      flex: 1 1 100%;
+      max-width: 100%;
+    }
+
+    &-title {
+      display: block;
+      padding-bottom: 12px;
+      font-family: 'Onest', sans-serif;
+      font-weight: 600;
+      font-size: 40px;
+      line-height: 140%;
+      text-transform: uppercase;
+      color: #fff;
+      border-bottom: 1px solid #fff;
+    }
+
+    &-description {
+      margin: 8px 0 0;
+      font-family: 'Onest', sans-serif;
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 140%;
+      color: #fff;
+    }
+  }
+}
