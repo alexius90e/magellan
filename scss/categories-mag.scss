@@ -1,0 +1,106 @@
+@import './mixins';
+
+.categories-mag {
+  background: #1f2023;
+
+  &__container {
+    padding: 0 15px;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    @include desktoplg {
+      gap: 24px;
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: stretch;
+    flex-direction: column;
+    flex: 0 0 calc(100% / 4 - 30px / 4 * 3);
+    max-width: calc(100% / 4 - 30px / 4 * 3);
+    padding: 15px 20px 20px;
+    box-sizing: border-box;
+    border: 1px solid #3a3a3a;
+    border-radius: 20px;
+    background: linear-gradient(39deg, #1e212a 0%, #1b3b89 100%);
+
+    @include desktoplg {
+      flex: 0 0 calc(100% / 4 - 24px / 4 * 3);
+      max-width: calc(100% / 4 - 24px / 4 * 3);
+    }
+
+    @include desktop {
+      flex: 0 0 calc(100% / 2 - 24px / 2);
+      max-width: calc(100% / 2 - 24px / 2);
+    }
+
+    @include mobile {
+      flex: 1 1 100%;
+      max-width: 100%;
+    }
+
+    &-photo {
+      margin: 0;
+      overflow: hidden;
+
+      &-image {
+        display: block;
+        min-width: 100%;
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    &-title {
+      margin: 24px 0 0;
+      font-family: 'Onest', sans-serif;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 140%;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    &-description {
+      flex: 1 1 auto;
+      margin: 2px 0 0;
+      font-family: 'Onest', sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 140%;
+      color: #a8aaae;
+    }
+
+    &-actions {
+      margin: 20px 0 0;
+
+      &-button {
+        display: inline-block;
+        width: 100%;
+        padding: 10px;
+        font-family: 'Onest', sans-serif;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 140%;
+        letter-spacing: -0.01em;
+        text-transform: uppercase;
+        text-align: center;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        background-color: #285bd9;
+        transition: background-color ease-out 0.2s;
+        cursor: pointer;
+
+        &:hover {
+          background-color: #224fc2;
+        }
+      }
+    }
+  }
+}

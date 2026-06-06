@@ -1,0 +1,241 @@
+.kontakty-v-1 {
+  background-color: #1f2023;
+}
+.kontakty-v-1__container {
+  padding: 0 15px;
+}
+.kontakty-v-1__wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 30px;
+}
+@media (max-width: 1410px) {
+  .kontakty-v-1__wrapper {
+    gap: 20px;
+  }
+}
+@media (max-width: 576px) {
+  .kontakty-v-1__wrapper {
+    gap: 15px;
+  }
+}
+.kontakty-v-1__card {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px 64px;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 calc(33.3333333333% - 20px);
+          flex: 0 0 calc(33.3333333333% - 20px);
+  padding: 24px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+@media (max-width: 1410px) {
+  .kontakty-v-1__card {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 calc(33.3333333333% - 13.3333333333px);
+            flex: 0 0 calc(33.3333333333% - 13.3333333333px);
+    gap: 20px;
+  }
+}
+@media (max-width: 1024px) {
+  .kontakty-v-1__card {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 calc(50% - 10px);
+            flex: 0 0 calc(50% - 10px);
+  }
+}
+@media (max-width: 768px) {
+  .kontakty-v-1__card {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-flex: 1;
+        -ms-flex: 1 1 100%;
+            flex: 1 1 100%;
+    padding: 16px;
+  }
+}
+.kontakty-v-1__card_main {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 calc(66.6666666667% - 10px);
+          flex: 0 0 calc(66.6666666667% - 10px);
+  background: -webkit-gradient(linear, left top, right top, from(#1e212a), to(#1a4bc6));
+  background: linear-gradient(90deg, #1e212a 0%, #1a4bc6 100%);
+}
+@media (max-width: 1410px) {
+  .kontakty-v-1__card_main {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 calc(66.6666666667% - 6.6666666667px);
+            flex: 0 0 calc(66.6666666667% - 6.6666666667px);
+  }
+}
+@media (max-width: 1024px) {
+  .kontakty-v-1__card_main {
+    -webkit-box-flex: 1;
+        -ms-flex: 1 1 100%;
+            flex: 1 1 100%;
+  }
+}
+.kontakty-v-1__card_logo {
+  background: -webkit-gradient(linear, right top, left top, from(#18357c), to(#081026));
+  background: linear-gradient(270deg, #18357c 0%, #081026 100%);
+}
+.kontakty-v-1__card-info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .kontakty-v-1__card-info {
+    -webkit-box-flex: 1;
+        -ms-flex: 1 1 100%;
+            flex: 1 1 100%;
+  }
+}
+.kontakty-v-1__card-location {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-line-pack: inherit;
+      align-content: inherit;
+  gap: 12px;
+  padding-bottom: 15px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 140%;
+  text-transform: uppercase;
+  color: #1a49bf;
+  border-bottom: 1px solid #1a49bf;
+}
+.kontakty-v-1__card-location::before {
+  content: "";
+  display: inline-block;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 auto;
+          flex: 0 0 auto;
+  width: 24px;
+  aspect-ratio: 1;
+  background: url(../assets/kontakty-v-1/pin.svg) center/24px no-repeat;
+}
+.kontakty-v-1__card_main .kontakty-v-1__card-location {
+  color: #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+.kontakty-v-1__card-details {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 12px;
+}
+.kontakty-v-1__card-contact {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+}
+.kontakty-v-1__card-contact-label {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 80px;
+          flex: 0 0 80px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: #a8aaae;
+}
+.kontakty-v-1__card-contact-value {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-flex: 1;
+      -ms-flex: 1 1 auto;
+          flex: 1 1 auto;
+  gap: 20px;
+}
+.kontakty-v-1__card-contact-value-address, .kontakty-v-1__card-contact-value-email {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: #000;
+}
+.kontakty-v-1__card-contact-value-phone {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+  color: #000;
+}
+.kontakty-v-1__card_main .kontakty-v-1__card-contact-value-address, .kontakty-v-1__card_main .kontakty-v-1__card-contact-value-email, .kontakty-v-1__card_main .kontakty-v-1__card-contact-value-phone {
+  color: #ffffff;
+}
+.kontakty-v-1__card-logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin: 0;
+  min-height: 212px;
+}
+.kontakty-v-1__card-logo-image {
+  display: block;
+  max-width: 100%;
+}
+.kontakty-v-1__card-photo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-line-pack: inherit;
+      align-content: inherit;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 400px;
+          flex: 0 0 400px;
+  max-width: 400px;
+  margin: 0;
+}
+@media (max-width: 1410px) {
+  .kontakty-v-1__card-photo {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 320px;
+            flex: 0 0 320px;
+    max-width: 320px;
+  }
+}
+@media (max-width: 768px) {
+  .kontakty-v-1__card-photo {
+    -webkit-box-flex: 1;
+        -ms-flex: 1 1 100%;
+            flex: 1 1 100%;
+    max-width: none;
+  }
+}
+.kontakty-v-1__card-photo-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}

@@ -1,0 +1,192 @@
+@import './b-mixins';
+
+.kontakty-v-1 {
+  background-color: #1f2023;
+
+  &__container {
+    padding: 0 15px;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    @include desktoplg {
+      gap: 20px;
+    }
+
+    @include mobile {
+      gap: 15px;
+    }
+  }
+
+  &__card {
+    display: flex;
+    gap: 20px 64px;
+    flex: 0 0 calc(100% / 3 - 30px / 3 * 2);
+    padding: 24px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #ffffff;
+
+    @include desktoplg {
+      flex: 0 0 calc(100% / 3 - 20px / 3 * 2);
+      gap: 20px;
+    }
+
+    @include laptop {
+      flex: 0 0 calc(100% / 2 - 20px / 2);
+    }
+
+    @include tablet {
+      flex-wrap: wrap;
+      flex: 1 1 100%;
+      padding: 16px;
+    }
+
+    &_main {
+      flex: 0 0 calc(100% / 3 * 2 - 30px / 3);
+      background: linear-gradient(90deg, #1e212a 0%, #1a4bc6 100%);
+
+      @include desktoplg {
+        flex: 0 0 calc(100% / 3 * 2 - 20px / 3);
+      }
+
+      @include laptop {
+        flex: 1 1 100%;
+      }
+    }
+
+    &_logo {
+      background: linear-gradient(270deg, #18357c 0%, #081026 100%);
+    }
+
+    &-info {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      @include tablet {
+        flex: 1 1 100%;
+      }
+    }
+
+    &-location {
+      display: flex;
+      align-content: inherit;
+      gap: 12px;
+      padding-bottom: 15px;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 140%;
+      text-transform: uppercase;
+      color: #1a49bf;
+      border-bottom: 1px solid #1a49bf;
+
+      &::before {
+        content: '';
+        display: inline-block;
+        flex: 0 0 auto;
+        width: 24px;
+        aspect-ratio: 1;
+        background: url(../assets/kontakty-v-1/pin.svg) center / 24px no-repeat;
+      }
+    }
+
+    &_main &-location {
+      color: #ffffff;
+      border-bottom: 1px solid #ffffff;
+    }
+
+    &-details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &-contact {
+      display: flex;
+      gap: 10px;
+
+      &-label {
+        flex: 0 0 80px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 140%;
+        color: #a8aaae;
+      }
+
+      &-value {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 auto;
+        gap: 20px;
+
+        &-address,
+        &-email {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 140%;
+          color: #000;
+        }
+
+        &-phone {
+          font-weight: 400;
+          font-size: 20px;
+          line-height: 140%;
+          color: #000;
+        }
+      }
+    }
+
+    &_main &-contact {
+      &-value {
+        &-address,
+        &-email,
+        &-phone {
+          color: #ffffff;
+        }
+      }
+    }
+
+    &-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      min-height: 212px;
+
+      &-image {
+        display: block;
+        max-width: 100%;
+      }
+    }
+
+    &-photo {
+      display: flex;
+      align-content: inherit;
+      justify-content: center;
+      flex: 0 0 400px;
+      max-width: 400px;
+      margin: 0;
+
+      @include desktoplg {
+        flex: 0 0 320px;
+        max-width: 320px;
+      }
+
+      @include tablet {
+        flex: 1 1 100%;
+        max-width: none;
+      }
+
+      &-image {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+    }
+  }
+}
